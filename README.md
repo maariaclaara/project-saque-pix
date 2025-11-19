@@ -179,35 +179,6 @@ docker compose up -d --build
   - Prevenção de double spending
 
 
-## 🧱 Arquitetura
-app/
- ├─ Controller/
- │   ├─ AccountController.php
- │   └─ WithdrawController.php
- ├─ Service/
- │   ├─ AccountService.php
- │   ├─ WithdrawService.php
- │   └─ MailService.php
- ├─ Commands/
- │   └─ ProcessScheduledWithdrawCommand.php
- ├─ Models/
- │   ├─ Account.php
- │   ├─ AccountWithdraw.php
- │   └─ AccountWithdrawPix.php
-
-- Pontos fortes:
-
-  - Controllers → finos, só tratam requisições
-
-  - Services → toda regra de negócio
-
-  - Command → processamento isolado do cron
-
-  - Logs estruturados
-
-  - Migrations completas e indexadas
-
-
 ## 🧩 Migrations — Principais tabelas
 - account
 
@@ -279,5 +250,6 @@ app/
 - Teste de integração do fluxo de saque
 
 - Teste do cron usando database isolado
+
 
 - Teste de e-mail com Mailhog API
