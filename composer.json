@@ -1,0 +1,22 @@
+{
+    "name": "saquepix/saque-pix",
+    "description": "Teste técnico Saque PIX com PHP 8 e Hyperf 3",
+    "require": {
+        "php": ">=8.0",
+        "hyperf/framework": "^3.1",
+        "hyperf/db-connection": "^3.1",
+        "hyperf/http-server": "^3.1",
+        "hyperf/utils": "^3.1"
+    },
+    
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require-dev": {
+        "hyperf/testing": "^3.1"
+    }
+}
