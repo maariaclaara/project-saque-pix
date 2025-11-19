@@ -1,0 +1,64 @@
+# -----------------------------------
+# Ignorar dependências
+# -----------------------------------
+vendor/
+node_modules/
+
+# -----------------------------------
+# Ignorar arquivos de ambiente
+# -----------------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------------
+# Logs, cache e temporários
+# -----------------------------------
+runtime/
+storage/
+*.log
+*.cache
+/tmp
+/cache
+/.cache
+
+# -----------------------------------
+# Código do Docker
+# -----------------------------------
+docker-compose.yml
+docker-compose.override.yml
+Dockerfile
+.docker/
+
+# -----------------------------------
+# Documentação
+# -----------------------------------
+README.md
+
+# -----------------------------------
+# IDEs / Editores
+# -----------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------------
+# Sistema operacional
+# -----------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# Testes
+# -----------------------------------
+coverage/
+phpunit.xml
+phpunit.xml.dist
+phpunit.result.cache
+
+# -----------------------------------
+# Builds / Deploy
+# -----------------------------------
+dist/
+build/

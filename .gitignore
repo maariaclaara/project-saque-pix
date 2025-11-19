@@ -1,0 +1,64 @@
+# -----------------------------------
+# Dependências do PHP / Composer
+# -----------------------------------
+/vendor/
+/composer.lock
+
+# -----------------------------------
+# Ambiente
+# -----------------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------------
+# Hyperf
+# -----------------------------------
+/runtime/
+/storage/
+
+# Logs
+*.log
+/storage/logs/*
+
+# Cache
+/.cache/
+/tmp/
+
+# -----------------------------------
+# Docker
+# -----------------------------------
+/docker/
+/docker-compose.override.yml
+
+# Arquivos gerados por containers
+/.docker/
+/*.pid
+
+# -----------------------------------
+# IDEs / Editores
+# -----------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------------
+# Sistema operacional
+# -----------------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# Testes
+# -----------------------------------
+/coverage/
+/phpunit.xml
+phpunit.result.cache
+
+# -----------------------------------
+# Build / deploy
+# -----------------------------------
+/node_modules/
+/dist/
+/build/
